@@ -1,0 +1,2 @@
+print("susto");
+print("aaaaaaaah");
